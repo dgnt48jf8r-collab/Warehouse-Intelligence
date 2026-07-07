@@ -1,0 +1,30 @@
+﻿{
+    "latest_version":  "0.1.1",
+    "release_date":  "2026-07-06",
+    "download_location":  "PENDING_VALIDATION_NO_UPLOAD_YET",
+    "archive_filename":  "WarehouseIntelligence_v0.1.1.zip",
+    "checksum":  "2443da7514e19241cd8cff5ac5c98f8269d328e0f7372e3c36ecbf659813baaa",
+    "checksum_algorithm":  "SHA256",
+    "minimum_supported_version":  "0.1.0",
+    "required_schema_version":  15,
+    "release_notes":  "RELEASE_NOTES.md",
+    "updater_rules":  {
+                          "may_replace":  [
+                                              "application files",
+                                              "docs",
+                                              "launchers"
+                                          ],
+                          "must_preserve":  [
+                                                "selected source paths",
+                                                "source_selection.json",
+                                                "user settings",
+                                                "investigations",
+                                                "change tests",
+                                                "measurements",
+                                                "saved reports",
+                                                "map metadata",
+                                                "local DuckDB databases",
+                                                "app-owned parquet lake"
+                                            ]
+                      }
+}
