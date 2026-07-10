@@ -1,30 +1,16 @@
-﻿{
-    "latest_version":  "0.1.1",
-    "release_date":  "2026-07-06",
-    "download_location":  "PENDING_VALIDATION_NO_UPLOAD_YET",
-    "archive_filename":  "WarehouseIntelligence_v0.1.1.zip",
-    "checksum":  "2443da7514e19241cd8cff5ac5c98f8269d328e0f7372e3c36ecbf659813baaa",
-    "checksum_algorithm":  "SHA256",
-    "minimum_supported_version":  "0.1.0",
-    "required_schema_version":  15,
-    "release_notes":  "RELEASE_NOTES.md",
-    "updater_rules":  {
-                          "may_replace":  [
-                                              "application files",
-                                              "docs",
-                                              "launchers"
-                                          ],
-                          "must_preserve":  [
-                                                "selected source paths",
-                                                "source_selection.json",
-                                                "user settings",
-                                                "investigations",
-                                                "change tests",
-                                                "measurements",
-                                                "saved reports",
-                                                "map metadata",
-                                                "local DuckDB databases",
-                                                "app-owned parquet lake"
-                                            ]
-                      }
+{
+    "app_name":  "Warehouse Data Collector",
+    "latest_version":  "0.2.40",
+    "release_date":  "2026-07-10",
+    "download_url":  "https://github.com/dgnt48jf8r-collab/test/releases/download/v0.2.40/WarehouseDataCollector-portable.zip",
+    "sha256":  "05A6EE1EB00E27DD1660EF0D29B568A261683826921CFF066F64C7D173326CFF",
+    "notes":  [
+                  "Built from the last known good 0.2.39 app baseline.",
+                  "Removed the AS400 extraction/import subsystem.",
+                  "Added independent FactSkaffevarer Trace extraction.",
+                  "Added compact sidebar help pop-out with Balchen Media logo.",
+                  "Added daily Trace operation with separate Main Trace and FactSkaffevarer results.",
+                  "AS400 is now an external dataset only.",
+                  "Trace behavior is unchanged."
+              ]
 }
